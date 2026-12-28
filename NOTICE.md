@@ -1,11 +1,11 @@
-# NOTICE — attribution and license
+# NOTICE - attribution and license
 
 ## Map data
 
 Map data in this repository is derived from:
 
-- **OpenStreetMap** — © OpenStreetMap contributors, https://www.openstreetmap.org/copyright
-- **Protomaps Basemap** (daily builds of OpenStreetMap data) — https://protomaps.com
+- **OpenStreetMap** - © OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+- **Protomaps Basemap** (daily builds of OpenStreetMap data) - https://protomaps.com
 
 The databases and derivative databases are made available under the
 **Open Data Commons Open Database License (ODbL) 1.0**:
@@ -21,18 +21,21 @@ The full license text is in [`LICENSE`](LICENSE).
 
 ## Modifications
 
-The map data was extracted from Protomaps Basemap into 5°×5° sectors
-(`pmtiles extract`), and the search index (`search.db`) was generated from the
-resulting vector tiles by the 195Maps publisher. These are derivative databases
-of the OpenStreetMap/Protomaps database and are offered under ODbL 1.0.
+The map data was extracted from Protomaps Basemap by the 195Maps publisher: one pack
+per first-level administrative region of a country (oblast, state, province, region,
+department, etc.), clipped to the region polygon with `pmtiles extract --region`. The
+search index (`search.db`) was generated from the resulting vector tiles. These are
+derivative databases of the OpenStreetMap/Protomaps database and are offered under
+ODbL 1.0.
 
 No technical measures restrict the rights granted by ODbL 1.0 to recipients of
 these files.
 
 ## Other data
 
-- Land, continent and country-name mask: **Natural Earth** (public domain),
-  https://www.naturalearthdata.com/about/terms-of-use/
+- Administrative region boundaries, bboxes and names (plus the simplified
+  `outlines.json`): **Natural Earth** 10m admin-1 states/provinces and admin-0
+  countries (public domain), https://www.naturalearthdata.com/about/terms-of-use/
 
 ## Software
 
